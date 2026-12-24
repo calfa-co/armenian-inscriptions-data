@@ -1,0 +1,17 @@
+{
+ "crop": {
+  "box": [
+   842,
+   2553,
+   1912,
+   2795
+  ],
+  "page": "CatInsc_6_000068"
+ },
+ "crop_status": "accepted",
+ "fields": {},
+ "id": "v6-n131",
+ "source_issue": 122,
+ "updated_at": "2026-12-24T20:55:47+00:00",
+ "updated_by": "CVidalG"
+}
