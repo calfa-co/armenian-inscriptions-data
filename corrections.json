@@ -94468,15 +94468,6 @@
   "updated_at": "2026-12-25T16:27:35+00:00",
   "updated_by": "CVidalG"
  },
- "v6-n206--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v6-n206--2",
-  "images_at": "2026-12-25T16:56:41+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T16:56:41+00:00",
-  "updated_by": "CVidalG"
- },
  "v6-n207": {
   "crop": {
    "box": [
@@ -95310,7 +95301,7 @@
   "updated_at": "2026-12-25T16:45:29+00:00",
   "updated_by": "CVidalG"
  },
- "v6-n236ա": {
+ "v6-n236": {
   "crop": {
    "box": [
     663,
@@ -95322,7 +95313,7 @@
   },
   "crop_status": "accepted",
   "fields": {},
-  "id": "v6-n236ա",
+  "id": "v6-n236",
   "images_at": "2026-12-25T23:16:49+00:00",
   "images_by": "CVidalG",
   "photos": {
@@ -96202,7 +96193,7 @@
   "updated_at": "2026-12-25T16:30:57+00:00",
   "updated_by": "CVidalG"
  },
- "v6-n260ը": {
+ "v6-n260բ": {
   "crop": {
    "box": [
     258,
@@ -96214,7 +96205,7 @@
   },
   "crop_status": "corrected",
   "fields": {},
-  "id": "v6-n260ը",
+  "id": "v6-n260բ",
   "images_at": "2026-12-25T23:17:08+00:00",
   "images_by": "CVidalG",
   "photos": {
@@ -96804,6 +96795,15 @@
   "updated_at": "2026-12-25T16:31:25+00:00",
   "updated_by": "CVidalG"
  },
+ "v6-n279բ": {
+  "crop_status": "rejected",
+  "fields": {},
+  "id": "v6-n279բ",
+  "images_at": "2026-12-25T21:49:44+00:00",
+  "images_by": "CVidalG",
+  "updated_at": "2026-12-25T21:49:44+00:00",
+  "updated_by": "CVidalG"
+ },
  "v6-n279դ": {
   "crop_status": "rejected",
   "fields": {},
@@ -96829,15 +96829,6 @@
     "width": 935
    }
   },
-  "updated_at": "2026-12-25T21:49:44+00:00",
-  "updated_by": "CVidalG"
- },
- "v6-n279ը": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v6-n279ը",
-  "images_at": "2026-12-25T21:49:44+00:00",
-  "images_by": "CVidalG",
   "updated_at": "2026-12-25T21:49:44+00:00",
   "updated_by": "CVidalG"
  },
@@ -98881,6 +98872,15 @@
   "images_at": "2026-12-25T21:50:01+00:00",
   "images_by": "CVidalG",
   "updated_at": "2026-12-25T21:50:01+00:00",
+  "updated_by": "CVidalG"
+ },
+ "v6-n340գ": {
+  "crop_status": "rejected",
+  "fields": {},
+  "id": "v6-n340գ",
+  "images_at": "2026-12-25T16:56:41+00:00",
+  "images_by": "CVidalG",
+  "updated_at": "2026-12-25T16:56:41+00:00",
   "updated_by": "CVidalG"
  },
  "v6-n340դ": {
