@@ -120,7 +120,7 @@ jobs:
           printf '%s\n\nCloses #%s\n\nCo-authored-by: %s <%s+%s@users.noreply.github.com>\n' \
             "$SUMMARY" "$ISSUE_NUM" "$ISSUE_USER" "$AUTHOR_ID" "$ISSUE_USER" > "$RUNNER_TEMP/msg"
           for attempt in 1 2 3 4 5; do
-            git add corrections/ corrections.json
+            git add corrections.json
             git diff --cached --quiet || git commit -q -F "$RUNNER_TEMP/msg"
             git push -q origin HEAD:"$BRANCH" && exit 0
             # Another correction landed first: start again from it.

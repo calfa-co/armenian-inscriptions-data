@@ -4,12 +4,12 @@
 # (apply-correction.yml opens it as a pull request from correction/<issue>).
 #
 # Merged: the reviewer who merged it is recorded on the notice as approved_by,
-# and corrections.json - the file the site reads - is rebuilt, which is the
+# and it is added to corrections.json - the file the site reads - which is the
 # moment the correction appears on the site. Closed unmerged: the issue is
 # closed as declined. Either way the branch is deleted.
 #
-# Run by hand (workflow_dispatch), it only rebuilds corrections.json, e.g.
-# after someone edited corrections/ directly.
+# Run by hand (workflow_dispatch), it only folds what is left in corrections/
+# into corrections.json.
 name: publish reviewed correction
 
 on:
@@ -35,7 +35,7 @@ jobs:
         with:
           ref: ${{ github.event.repository.default_branch }}
 
-      - name: Record the approval and rebuild corrections.json
+      - name: Record the approval and update corrections.json
         if: github.event_name == 'workflow_dispatch' || github.event.pull_request.merged
         env:
           APPROVER: ${{ github.event.pull_request.merged_by.login }}
@@ -49,11 +49,11 @@ jobs:
           if [ -n "$PR_NUM" ]; then
             msg="publish: correction from #$ISSUE_NUM, approved by @$APPROVER in #$PR_NUM"
           else
-            msg="publish: rebuild corrections.json"
+            msg="publish: update corrections.json"
           fi
           for attempt in 1 2 3 4 5; do
             python3 .github/scripts/publish_corrections.py
-            git add corrections/ corrections.json
+            git add -A             # the file of the pull request is removed
             git diff --cached --quiet && exit 0
             git commit -q -m "$msg"
             git push -q origin HEAD:"$BRANCH" && exit 0
@@ -62,7 +62,7 @@ jobs:
             git fetch -q origin "$BRANCH"
             git reset -q --hard FETCH_HEAD
           done
-          echo "::error::main kept moving; corrections.json was not rebuilt."
+          echo "::error::main kept moving; corrections.json was not updated."
           exit 1
 
       - name: Report on the issue and delete the branch

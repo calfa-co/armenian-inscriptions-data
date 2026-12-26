@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-"""Rebuilds corrections.json, and records who approved a reviewed correction.
+"""Adds a reviewed correction to corrections.json, and records who approved it.
 
-corrections/<id>.json is the source of truth; corrections.json is the single
-file the site fetches, because a browser cannot fetch 7592 little files. It is
-rebuilt here rather than in a correction's pull request, so that two pending
-pull requests on different notices never conflict over the aggregate.
+corrections.json holds every correction and is the file the site fetches. A
+pull request does not touch it: it carries what it changes in a file of its
+own, corrections/<id>.json, so that two pending pull requests never conflict.
+Once one is merged, its file is folded into corrections.json here and removed.
 
 Run after a correction pull request is merged (APPROVER, ISSUE_NUM and PR_NUM
 set): the record that came from that issue is stamped with the reviewer who
-merged it. Run without them, it only rebuilds the aggregate.
+merged it. Run without them, it only folds the files that are there.
 """
 from __future__ import annotations
 
@@ -21,12 +21,39 @@ CORRECTIONS = Path("corrections")
 AGGREGATE = Path("corrections.json")
 
 
-def write_aggregate() -> None:
-    agg = {}
-    for f in sorted(CORRECTIONS.glob("*.json")):
-        agg[f.stem] = json.loads(f.read_text(encoding="utf-8"))
+def merged(rec: dict | None, change: dict) -> dict:
+    """What is recorded for a notice once `change` is added to it. Two corrections
+    touching different fields of one notice both survive."""
+    rec = dict(rec or {})
+    # An approval covers the values the reviewer saw. Any later change to the
+    # notice needs its own, so the old one is dropped rather than carried over.
+    for k in ("approved_by", "approved_at", "approved_in"):
+        rec.pop(k, None)
+    fields = {**rec.get("fields", {}), **change.get("fields", {})}
+    rec.update(change, fields=fields)
+    if change.get("crop") is not None:
+        rec.setdefault("crop_status", "corrected")
+    if change.get("crop_status") in ("rejected", "unreviewed"):
+        rec.pop("crop", None)
+    return rec
+
+
+def read_aggregate() -> dict:
+    return json.loads(AGGREGATE.read_text(encoding="utf-8")) if AGGREGATE.exists() else {}
+
+
+def write_aggregate(agg: dict) -> None:
     AGGREGATE.write_text(json.dumps(agg, ensure_ascii=False, indent=1, sort_keys=True) + "\n",
                          encoding="utf-8")
+
+
+def fold() -> None:
+    agg, files = read_aggregate(), sorted(CORRECTIONS.glob("*.json"))
+    for f in files:
+        agg[f.stem] = merged(agg.get(f.stem), json.loads(f.read_text(encoding="utf-8")))
+    write_aggregate(agg)
+    for f in files:
+        f.unlink()
 
 
 def stamp_approval(approver: str, issue: int, pr: int) -> list[str]:
@@ -49,7 +76,7 @@ def main() -> int:
     if approver and issue.isdigit() and pr.isdigit():
         stamped = stamp_approval(approver, int(issue), int(pr))
         print(f"approved by {approver}: {', '.join(stamped) or 'no record from #' + issue}")
-    write_aggregate()
+    fold()
     return 0
 
 
