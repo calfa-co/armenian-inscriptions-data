@@ -41401,15 +41401,6 @@
   "updated_at": "2026-12-25T21:33:44+00:00",
   "updated_by": "CVidalG"
  },
- "v4-n1098": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v4-n1098",
-  "images_at": "2026-12-25T21:46:11+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T21:46:11+00:00",
-  "updated_by": "CVidalG"
- },
  "v4-n1098--2": {
   "crop": {
    "box": [
@@ -48445,15 +48436,6 @@
    }
   },
   "updated_at": "2026-12-25T20:27:01+00:00",
-  "updated_by": "CVidalG"
- },
- "v4-n138--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v4-n138--2",
-  "images_at": "2026-12-25T21:47:08+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T21:47:08+00:00",
   "updated_by": "CVidalG"
  },
  "v4-n1380": {
@@ -72019,24 +72001,6 @@
   "images_at": "2026-12-25T21:27:44+00:00",
   "images_by": "CVidalG",
   "updated_at": "2026-12-25T21:27:44+00:00",
-  "updated_by": "CVidalG"
- },
- "v4-nԱ": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v4-nԱ",
-  "images_at": "2026-12-25T21:46:11+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T21:46:11+00:00",
-  "updated_by": "CVidalG"
- },
- "v4-nԲ": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v4-nԲ",
-  "images_at": "2026-12-25T21:46:11+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T21:46:11+00:00",
   "updated_by": "CVidalG"
  },
  "v5-n1": {
