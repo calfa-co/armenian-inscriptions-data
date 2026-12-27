@@ -80,7 +80,8 @@ def main() -> int:
         fail(f"the correction block is not valid JSON ({e}).")
 
     nid = payload.get("id")
-    if not isinstance(nid, str) or not re.fullmatch(r"[A-Za-z0-9_.԰-֏-]{1,64}", nid):
+    # Numbers as printed: also v10-n1*, v4-n768,769 and v2-n98—101.
+    if not isinstance(nid, str) or not re.fullmatch(r"[A-Za-z0-9_.*,԰-֏—-]{1,64}", nid):
         fail("the correction has no usable notice id.")
 
     notices = Path("notices.jsonl")
