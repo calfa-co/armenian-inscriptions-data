@@ -120847,15 +120847,6 @@
   "updated_at": "2026-12-25T11:44:27+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n101--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n101--2",
-  "images_at": "2026-12-25T12:18:19+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:19+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n1010": {
   "crop": {
    "box": [
@@ -121076,15 +121067,6 @@
    }
   },
   "updated_at": "2026-12-25T12:20:53+00:00",
-  "updated_by": "CVidalG"
- },
- "v9-n102--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n102--2",
-  "images_at": "2026-12-25T12:18:19+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:19+00:00",
   "updated_by": "CVidalG"
  },
  "v9-n1020": {
@@ -121352,15 +121334,6 @@
   "updated_at": "2026-12-25T12:20:53+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n103--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n103--2",
-  "images_at": "2026-12-25T12:18:19+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:19+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n1030": {
   "crop_status": "rejected",
   "fields": {},
@@ -121555,15 +121528,6 @@
    }
   },
   "updated_at": "2026-12-25T12:20:53+00:00",
-  "updated_by": "CVidalG"
- },
- "v9-n104--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n104--2",
-  "images_at": "2026-12-25T12:18:19+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:19+00:00",
   "updated_by": "CVidalG"
  },
  "v9-n1040": {
@@ -121796,15 +121760,6 @@
   "updated_at": "2026-12-25T12:20:53+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n105--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n105--2",
-  "images_at": "2026-12-25T12:18:19+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:19+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n1050": {
   "crop_status": "rejected",
   "fields": {},
@@ -122000,15 +121955,6 @@
   "updated_at": "2026-12-25T12:20:53+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n106--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n106--2",
-  "images_at": "2026-12-25T12:18:19+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:19+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n1060": {
   "crop": {
    "box": [
@@ -122097,15 +122043,6 @@
   "updated_at": "2026-12-25T12:41:13+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n1062--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n1062--2",
-  "images_at": "2026-12-25T12:18:30+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:30+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n1063": {
   "crop": {
    "box": [
@@ -122141,15 +122078,6 @@
   "updated_at": "2026-12-25T12:41:14+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n1063--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n1063--2",
-  "images_at": "2026-12-25T12:18:30+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:30+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n1064": {
   "crop": {
    "box": [
@@ -122183,15 +122111,6 @@
    }
   },
   "updated_at": "2026-12-25T12:41:14+00:00",
-  "updated_by": "CVidalG"
- },
- "v9-n1064--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n1064--2",
-  "images_at": "2026-12-25T12:18:30+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:30+00:00",
   "updated_by": "CVidalG"
  },
  "v9-n1065": {
@@ -122317,15 +122236,6 @@
    }
   },
   "updated_at": "2026-12-25T12:20:33+00:00",
-  "updated_by": "CVidalG"
- },
- "v9-n107--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n107--2",
-  "images_at": "2026-12-25T12:18:19+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:19+00:00",
   "updated_by": "CVidalG"
  },
  "v9-n1070": {
@@ -122525,15 +122435,6 @@
   "updated_at": "2026-12-25T12:20:37+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n108--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n108--2",
-  "images_at": "2026-12-25T12:18:19+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:19+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n1080": {
   "crop": {
    "box": [
@@ -122623,15 +122524,6 @@
   "updated_at": "2026-12-25T12:41:24+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n1083-1084": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n1083-1084",
-  "images_at": "2026-12-25T12:18:30+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:30+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n1084": {
   "crop": {
    "box": [
@@ -122702,15 +122594,6 @@
   "updated_at": "2026-12-25T12:41:26+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n1085--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n1085--2",
-  "images_at": "2026-12-25T12:18:30+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:30+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n1086": {
   "crop": {
    "box": [
@@ -122762,15 +122645,6 @@
    }
   },
   "updated_at": "2026-12-25T12:41:26+00:00",
-  "updated_by": "CVidalG"
- },
- "v9-n1087--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n1087--2",
-  "images_at": "2026-12-25T12:18:31+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:31+00:00",
   "updated_by": "CVidalG"
  },
  "v9-n1088": {
@@ -122879,15 +122753,6 @@
   "updated_at": "2026-12-25T12:41:36+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n1090--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n1090--2",
-  "images_at": "2026-12-25T12:18:31+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:31+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n1091": {
   "crop": {
    "box": [
@@ -122939,15 +122804,6 @@
    }
   },
   "updated_at": "2026-12-25T12:41:36+00:00",
-  "updated_by": "CVidalG"
- },
- "v9-n1092--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n1092--2",
-  "images_at": "2026-12-25T12:18:31+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:31+00:00",
   "updated_by": "CVidalG"
  },
  "v9-n1093": {
@@ -123003,15 +122859,6 @@
   "updated_at": "2026-12-25T12:41:38+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n1094--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n1094--2",
-  "images_at": "2026-12-25T12:18:31+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:31+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n1095": {
   "crop": {
    "box": [
@@ -123045,15 +122892,6 @@
    }
   },
   "updated_at": "2026-12-25T12:41:38+00:00",
-  "updated_by": "CVidalG"
- },
- "v9-n1095--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n1095--2",
-  "images_at": "2026-12-25T12:18:31+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:31+00:00",
   "updated_by": "CVidalG"
  },
  "v9-n1096": {
@@ -123091,15 +122929,6 @@
   "updated_at": "2026-12-25T12:41:40+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n1096--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n1096--2",
-  "images_at": "2026-12-25T12:18:31+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:31+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n1097": {
   "crop": {
    "box": [
@@ -123135,15 +122964,6 @@
   "updated_at": "2026-12-25T12:41:40+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n1097--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n1097--2",
-  "images_at": "2026-12-25T12:18:31+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:31+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n1098": {
   "crop": {
    "box": [
@@ -123177,15 +122997,6 @@
    }
   },
   "updated_at": "2026-12-25T12:41:40+00:00",
-  "updated_by": "CVidalG"
- },
- "v9-n1098--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n1098--2",
-  "images_at": "2026-12-25T12:18:31+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:31+00:00",
   "updated_by": "CVidalG"
  },
  "v9-n1099": {
@@ -123867,15 +123678,6 @@
   "updated_at": "2026-12-25T12:20:53+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n112--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n112--2",
-  "images_at": "2026-12-25T12:18:19+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:19+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n1120": {
   "crop": {
    "box": [
@@ -124069,15 +123871,6 @@
    }
   },
   "updated_at": "2026-12-25T11:44:30+00:00",
-  "updated_by": "CVidalG"
- },
- "v9-n113--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n113--2",
-  "images_at": "2026-12-25T12:18:19+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:19+00:00",
   "updated_by": "CVidalG"
  },
  "v9-n1130": {
@@ -125208,15 +125001,6 @@
   "updated_at": "2026-12-25T12:18:58+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n12--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n12--2",
-  "images_at": "2026-12-25T13:01:40+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T13:01:40+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n120": {
   "crop": {
    "box": [
@@ -125489,15 +125273,6 @@
   "images_at": "2026-12-25T12:18:58+00:00",
   "images_by": "CVidalG",
   "updated_at": "2026-12-25T12:18:58+00:00",
-  "updated_by": "CVidalG"
- },
- "v9-n13--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n13--2",
-  "images_at": "2026-12-25T13:01:40+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T13:01:40+00:00",
   "updated_by": "CVidalG"
  },
  "v9-n130": {
@@ -125790,15 +125565,6 @@
   "updated_at": "2026-12-25T12:19:00+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n14--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n14--2",
-  "images_at": "2026-12-25T13:01:40+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T13:01:40+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n140": {
   "crop": {
    "box": [
@@ -126044,15 +125810,6 @@
   "updated_at": "2026-12-25T12:21:37+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n146--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n146--2",
-  "images_at": "2026-12-25T12:18:21+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:21+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n147": {
   "crop": {
    "box": [
@@ -126086,15 +125843,6 @@
    }
   },
   "updated_at": "2026-12-25T12:21:42+00:00",
-  "updated_by": "CVidalG"
- },
- "v9-n147-148": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n147-148",
-  "images_at": "2026-12-25T12:18:21+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:21+00:00",
   "updated_by": "CVidalG"
  },
  "v9-n148": {
@@ -126167,15 +125915,6 @@
   "updated_at": "2026-12-25T12:21:50+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n149--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n149--2",
-  "images_at": "2026-12-25T12:18:21+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:21+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n15": {
   "crop": {
    "box": [
@@ -126209,24 +125948,6 @@
    }
   },
   "updated_at": "2026-12-25T12:19:01+00:00",
-  "updated_by": "CVidalG"
- },
- "v9-n15--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n15--2",
-  "images_at": "2026-12-25T12:18:12+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:12+00:00",
-  "updated_by": "CVidalG"
- },
- "v9-n15--3": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n15--3",
-  "images_at": "2026-12-25T13:01:40+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T13:01:40+00:00",
   "updated_by": "CVidalG"
  },
  "v9-n150": {
@@ -126264,15 +125985,6 @@
   "updated_at": "2026-12-25T12:21:55+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n150--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n150--2",
-  "images_at": "2026-12-25T12:18:21+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:21+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n151": {
   "crop": {
    "box": [
@@ -126306,15 +126018,6 @@
    }
   },
   "updated_at": "2026-12-25T12:21:56+00:00",
-  "updated_by": "CVidalG"
- },
- "v9-n151--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n151--2",
-  "images_at": "2026-12-25T12:18:21+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:21+00:00",
   "updated_by": "CVidalG"
  },
  "v9-n152": {
@@ -126457,15 +126160,6 @@
   "updated_at": "2026-12-25T12:22:12+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n155--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n155--2",
-  "images_at": "2026-12-25T12:18:23+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:23+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n156": {
   "crop": {
    "box": [
@@ -126499,15 +126193,6 @@
    }
   },
   "updated_at": "2026-12-25T12:22:12+00:00",
-  "updated_by": "CVidalG"
- },
- "v9-n156--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n156--2",
-  "images_at": "2026-12-25T12:18:23+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:23+00:00",
   "updated_by": "CVidalG"
  },
  "v9-n157": {
@@ -126545,15 +126230,6 @@
   "updated_at": "2026-12-25T12:22:15+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n157--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n157--2",
-  "images_at": "2026-12-25T12:18:23+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:23+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n158": {
   "crop": {
    "box": [
@@ -126589,15 +126265,6 @@
   "updated_at": "2026-12-25T12:22:15+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n158--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n158--2",
-  "images_at": "2026-12-25T12:18:23+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:23+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n159": {
   "crop": {
    "box": [
@@ -126631,15 +126298,6 @@
    }
   },
   "updated_at": "2026-12-25T12:22:17+00:00",
-  "updated_by": "CVidalG"
- },
- "v9-n159--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n159--2",
-  "images_at": "2026-12-25T12:18:23+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:23+00:00",
   "updated_by": "CVidalG"
  },
  "v9-n16": {
@@ -126728,15 +126386,6 @@
    }
   },
   "updated_at": "2026-12-25T12:22:17+00:00",
-  "updated_by": "CVidalG"
- },
- "v9-n161--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n161--2",
-  "images_at": "2026-12-25T12:18:23+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:23+00:00",
   "updated_by": "CVidalG"
  },
  "v9-n162": {
@@ -126882,15 +126531,6 @@
   "updated_at": "2026-12-25T12:22:23+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n168--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n168--2",
-  "images_at": "2026-12-25T12:18:23+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:23+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n169": {
   "crop": {
    "box": [
@@ -126959,15 +126599,6 @@
    }
   },
   "updated_at": "2026-12-25T11:43:09+00:00",
-  "updated_by": "CVidalG"
- },
- "v9-n17--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n17--2",
-  "images_at": "2026-12-25T12:18:12+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:12+00:00",
   "updated_by": "CVidalG"
  },
  "v9-n170": {
@@ -127439,15 +127070,6 @@
   "updated_at": "2026-12-25T11:43:13+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n19--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n19--2",
-  "images_at": "2026-12-25T12:18:12+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:12+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n190": {
   "crop": {
    "box": [
@@ -127588,15 +127210,6 @@
    }
   },
   "updated_at": "2026-12-25T12:22:53+00:00",
-  "updated_by": "CVidalG"
- },
- "v9-n195--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n195--2",
-  "images_at": "2026-12-25T12:18:24+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:24+00:00",
   "updated_by": "CVidalG"
  },
  "v9-n196": {
@@ -127751,15 +127364,6 @@
    }
   },
   "updated_at": "2026-12-25T11:45:14+00:00",
-  "updated_by": "CVidalG"
- },
- "v9-n201--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n201--2",
-  "images_at": "2026-12-25T12:18:24+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:24+00:00",
   "updated_by": "CVidalG"
  },
  "v9-n202": {
@@ -127941,15 +127545,6 @@
   "updated_at": "2026-12-25T11:43:16+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n21--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n21--2",
-  "images_at": "2026-12-25T12:18:12+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:12+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n210": {
   "crop": {
    "box": [
@@ -128027,15 +127622,6 @@
    }
   },
   "updated_at": "2026-12-25T12:23:08+00:00",
-  "updated_by": "CVidalG"
- },
- "v9-n213--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n213--2",
-  "images_at": "2026-12-25T12:18:24+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:24+00:00",
   "updated_by": "CVidalG"
  },
  "v9-n214": {
@@ -129668,15 +129254,6 @@
   "updated_at": "2026-12-25T12:19:09+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n28--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n28--2",
-  "images_at": "2026-12-25T12:18:17+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:17+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n280": {
   "crop": {
    "box": [
@@ -130997,15 +130574,6 @@
   "updated_at": "2026-12-25T12:19:12+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n32--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n32--2",
-  "images_at": "2026-12-25T12:18:17+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:17+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n320": {
   "crop": {
    "box": [
@@ -131731,15 +131299,6 @@
    }
   },
   "updated_at": "2026-12-25T12:19:12+00:00",
-  "updated_by": "CVidalG"
- },
- "v9-n34--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n34--2",
-  "images_at": "2026-12-25T12:18:17+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:17+00:00",
   "updated_by": "CVidalG"
  },
  "v9-n340": {
@@ -133018,15 +132577,6 @@
   "updated_at": "2026-12-25T12:19:14+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n39--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n39--2",
-  "images_at": "2026-12-25T12:18:17+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:17+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n390": {
   "crop": {
    "box": [
@@ -133302,15 +132852,6 @@
   "updated_at": "2026-12-25T12:19:16+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n40--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n40--2",
-  "images_at": "2026-12-25T12:18:17+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:17+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n400": {
   "crop_status": "rejected",
   "fields": {},
@@ -133541,15 +133082,6 @@
   "updated_at": "2026-12-25T11:47:38+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n409--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n409--2",
-  "images_at": "2026-12-25T12:18:26+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:26+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n41": {
   "crop": {
    "box": [
@@ -133618,15 +133150,6 @@
    }
   },
   "updated_at": "2026-12-25T12:26:49+00:00",
-  "updated_by": "CVidalG"
- },
- "v9-n410--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n410--2",
-  "images_at": "2026-12-25T12:18:26+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:26+00:00",
   "updated_by": "CVidalG"
  },
  "v9-n411": {
@@ -133853,15 +133376,6 @@
   "updated_at": "2026-12-25T11:48:46+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n421--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n421--2",
-  "images_at": "2026-12-25T12:18:26+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:26+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n422": {
   "crop": {
    "box": [
@@ -133915,15 +133429,6 @@
   "updated_at": "2026-12-25T12:27:13+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n423--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n423--2",
-  "images_at": "2026-12-25T12:18:26+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:26+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n424": {
   "crop": {
    "box": [
@@ -133957,15 +133462,6 @@
    }
   },
   "updated_at": "2026-12-25T12:27:17+00:00",
-  "updated_by": "CVidalG"
- },
- "v9-n424--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n424--2",
-  "images_at": "2026-12-25T12:18:27+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:27+00:00",
   "updated_by": "CVidalG"
  },
  "v9-n425": {
@@ -134235,15 +133731,6 @@
   "updated_at": "2026-12-25T12:27:27+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n435--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n435--2",
-  "images_at": "2026-12-25T12:18:27+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:27+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n436": {
   "crop": {
    "box": [
@@ -134277,15 +133764,6 @@
    }
   },
   "updated_at": "2026-12-25T12:27:27+00:00",
-  "updated_by": "CVidalG"
- },
- "v9-n436--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n436--2",
-  "images_at": "2026-12-25T12:18:27+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:27+00:00",
   "updated_by": "CVidalG"
  },
  "v9-n437": {
@@ -134431,15 +133909,6 @@
   "updated_at": "2026-12-25T12:27:32+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n442--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n442--2",
-  "images_at": "2026-12-25T12:18:27+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:27+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n443": {
   "crop": {
    "box": [
@@ -134529,15 +133998,6 @@
   "updated_at": "2026-12-25T12:27:36+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n446--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n446--2",
-  "images_at": "2026-12-25T12:18:27+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:27+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n447": {
   "crop_status": "rejected",
   "fields": {},
@@ -134580,15 +134040,6 @@
    }
   },
   "updated_at": "2026-12-25T11:48:59+00:00",
-  "updated_by": "CVidalG"
- },
- "v9-n448--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n448--2",
-  "images_at": "2026-12-25T12:18:27+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:27+00:00",
   "updated_by": "CVidalG"
  },
  "v9-n449": {
@@ -134714,15 +134165,6 @@
    }
   },
   "updated_at": "2026-12-25T12:27:42+00:00",
-  "updated_by": "CVidalG"
- },
- "v9-n453--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n453--2",
-  "images_at": "2026-12-25T12:18:27+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:27+00:00",
   "updated_by": "CVidalG"
  },
  "v9-n454": {
@@ -137827,15 +137269,6 @@
   "updated_at": "2026-12-25T12:19:39+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n59--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n59--2",
-  "images_at": "2026-12-25T13:01:39+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T13:01:39+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n590": {
   "crop": {
    "box": [
@@ -138015,7 +137448,16 @@
   "updated_at": "2026-12-25T12:19:42+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n60--2": {
+ "v9-n600": {
+  "crop_status": "rejected",
+  "fields": {},
+  "id": "v9-n600",
+  "images_at": "2026-12-25T12:29:59+00:00",
+  "images_by": "CVidalG",
+  "updated_at": "2026-12-25T12:29:08+00:00",
+  "updated_by": "CVidalG"
+ },
+ "v9-n601": {
   "crop": {
    "box": [
     447,
@@ -138027,28 +137469,10 @@
   },
   "crop_status": "accepted",
   "fields": {},
-  "id": "v9-n60--2",
+  "id": "v9-n601",
   "images_at": "2026-12-25T12:29:59+00:00",
   "images_by": "CVidalG",
   "updated_at": "2026-12-25T12:29:14+00:00",
-  "updated_by": "CVidalG"
- },
- "v9-n60--3": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n60--3",
-  "images_at": "2026-12-25T13:01:39+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T13:01:39+00:00",
-  "updated_by": "CVidalG"
- },
- "v9-n600": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n600",
-  "images_at": "2026-12-25T12:29:59+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:29:08+00:00",
   "updated_by": "CVidalG"
  },
  "v9-n602": {
@@ -138122,15 +137546,6 @@
   "updated_at": "2026-12-25T12:30:41+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n604--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n604--2",
-  "images_at": "2026-12-25T12:18:29+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:29+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n605": {
   "crop": {
    "box": [
@@ -138200,15 +137615,6 @@
    }
   },
   "updated_at": "2026-12-25T11:51:54+00:00",
-  "updated_by": "CVidalG"
- },
- "v9-n607--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n607--2",
-  "images_at": "2026-12-25T12:18:29+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:29+00:00",
   "updated_by": "CVidalG"
  },
  "v9-n608": {
@@ -138282,15 +137688,6 @@
   "updated_at": "2026-12-25T12:19:44+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n61--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n61--2",
-  "images_at": "2026-12-25T13:01:39+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T13:01:39+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n610": {
   "crop": {
    "box": [
@@ -138362,15 +137759,6 @@
   "updated_at": "2026-12-25T12:30:43+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n612--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n612--2",
-  "images_at": "2026-12-25T12:18:29+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:29+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n613": {
   "crop_status": "rejected",
   "fields": {},
@@ -138415,15 +137803,6 @@
   "updated_at": "2026-12-25T11:53:36+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n614--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n614--2",
-  "images_at": "2026-12-25T12:18:29+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:29+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n615": {
   "crop": {
    "box": [
@@ -138459,15 +137838,6 @@
   "updated_at": "2026-12-25T11:53:41+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n615--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n615--2",
-  "images_at": "2026-12-25T12:18:29+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:29+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n616": {
   "crop": {
    "box": [
@@ -138501,15 +137871,6 @@
    }
   },
   "updated_at": "2026-12-25T12:30:45+00:00",
-  "updated_by": "CVidalG"
- },
- "v9-n616--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n616--2",
-  "images_at": "2026-12-25T12:18:29+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:29+00:00",
   "updated_by": "CVidalG"
  },
  "v9-n617": {
@@ -138565,15 +137926,6 @@
   "updated_at": "2026-12-25T12:30:47+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n618--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n618--2",
-  "images_at": "2026-12-25T12:18:29+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:29+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n619": {
   "crop": {
    "box": [
@@ -138625,15 +137977,6 @@
   "images_at": "2026-12-25T12:19:48+00:00",
   "images_by": "CVidalG",
   "updated_at": "2026-12-25T12:19:48+00:00",
-  "updated_by": "CVidalG"
- },
- "v9-n62--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n62--2",
-  "images_at": "2026-12-25T13:01:39+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T13:01:39+00:00",
   "updated_by": "CVidalG"
  },
  "v9-n620": {
@@ -138858,13 +138201,39 @@
   "updated_at": "2026-12-25T12:19:51+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n63--2": {
-  "crop_status": "rejected",
+ "v9-n630": {
+  "crop": {
+   "box": [
+    857,
+    1158,
+    1837,
+    1737
+   ],
+   "page": "CatInsc_9_000298"
+  },
+  "crop_status": "accepted",
   "fields": {},
-  "id": "v9-n63--2",
-  "images_at": "2026-12-25T13:01:39+00:00",
+  "id": "v9-n630",
+  "images_at": "2026-12-25T13:41:35+00:00",
   "images_by": "CVidalG",
-  "updated_at": "2026-12-25T13:01:39+00:00",
+  "photos": {
+   "CatInsc_9_000543": {
+    "boxes": [
+     {
+      "angle": 0,
+      "box": [
+       1102,
+       2036,
+       1983,
+       2539
+      ]
+     }
+    ],
+    "height": 3158,
+    "width": 2420
+   }
+  },
+  "updated_at": "2026-12-25T11:54:21+00:00",
   "updated_by": "CVidalG"
  },
  "v9-n631": {
@@ -140100,41 +139469,6 @@
   "images_at": "2026-12-25T12:05:31+00:00",
   "images_by": "CVidalG",
   "updated_at": "2026-12-25T12:05:31+00:00",
-  "updated_by": "CVidalG"
- },
- "v9-n68Ա": {
-  "crop": {
-   "box": [
-    857,
-    1158,
-    1837,
-    1737
-   ],
-   "page": "CatInsc_9_000298"
-  },
-  "crop_status": "accepted",
-  "fields": {},
-  "id": "v9-n68Ա",
-  "images_at": "2026-12-25T13:41:35+00:00",
-  "images_by": "CVidalG",
-  "photos": {
-   "CatInsc_9_000543": {
-    "boxes": [
-     {
-      "angle": 0,
-      "box": [
-       1102,
-       2036,
-       1983,
-       2539
-      ]
-     }
-    ],
-    "height": 3158,
-    "width": 2420
-   }
-  },
-  "updated_at": "2026-12-25T11:54:21+00:00",
   "updated_by": "CVidalG"
  },
  "v9-n69": {
@@ -142022,15 +141356,6 @@
    }
   },
   "updated_at": "2026-12-25T12:20:17+00:00",
-  "updated_by": "CVidalG"
- },
- "v9-n77--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n77--2",
-  "images_at": "2026-12-25T13:01:39+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T13:01:39+00:00",
   "updated_by": "CVidalG"
  },
  "v9-n770": {
@@ -144246,15 +143571,6 @@
   "updated_at": "2026-12-25T12:11:21+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n860--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n860--2",
-  "images_at": "2026-12-25T13:01:41+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T13:01:41+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n861": {
   "crop_status": "rejected",
   "fields": {},
@@ -144406,15 +143722,6 @@
   "updated_at": "2026-12-25T13:01:27+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n870--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n870--2",
-  "images_at": "2026-12-25T13:01:41+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T13:01:41+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n871": {
   "crop_status": "rejected",
   "fields": {},
@@ -144504,15 +143811,6 @@
   "updated_at": "2026-12-25T12:11:29+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n876--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n876--2",
-  "images_at": "2026-12-25T13:01:41+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T13:01:41+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n877": {
   "crop": {
    "box": [
@@ -144546,15 +143844,6 @@
    }
   },
   "updated_at": "2026-12-25T12:11:33+00:00",
-  "updated_by": "CVidalG"
- },
- "v9-n877--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n877--2",
-  "images_at": "2026-12-25T13:01:41+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T13:01:41+00:00",
   "updated_by": "CVidalG"
  },
  "v9-n878": {
@@ -144599,15 +143888,6 @@
    }
   },
   "updated_at": "2026-12-25T12:32:46+00:00",
-  "updated_by": "CVidalG"
- },
- "v9-n878--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n878--2",
-  "images_at": "2026-12-25T13:01:41+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T13:01:41+00:00",
   "updated_by": "CVidalG"
  },
  "v9-n879": {
@@ -144707,15 +143987,6 @@
   "updated_at": "2026-12-25T12:11:36+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n881--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n881--2",
-  "images_at": "2026-12-25T13:01:41+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T13:01:41+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n882": {
   "crop": {
    "box": [
@@ -144749,15 +144020,6 @@
    }
   },
   "updated_at": "2026-12-25T12:32:50+00:00",
-  "updated_by": "CVidalG"
- },
- "v9-n882--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n882--2",
-  "images_at": "2026-12-25T13:01:41+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T13:01:41+00:00",
   "updated_by": "CVidalG"
  },
  "v9-n883": {
@@ -146464,15 +145726,6 @@
   "updated_at": "2026-12-25T11:44:14+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n95--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n95--2",
-  "images_at": "2026-12-25T12:18:19+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:19+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n950": {
   "crop_status": "rejected",
   "fields": {},
@@ -146703,15 +145956,6 @@
   "updated_at": "2026-12-25T11:44:16+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n96--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n96--2",
-  "images_at": "2026-12-25T12:18:19+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:19+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n960": {
   "crop": {
    "box": [
@@ -146870,15 +146114,6 @@
    }
   },
   "updated_at": "2026-12-25T11:44:20+00:00",
-  "updated_by": "CVidalG"
- },
- "v9-n97--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n97--2",
-  "images_at": "2026-12-25T12:18:19+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:19+00:00",
   "updated_by": "CVidalG"
  },
  "v9-n970": {
@@ -147146,15 +146381,6 @@
   "updated_at": "2026-12-25T11:44:22+00:00",
   "updated_by": "CVidalG"
  },
- "v9-n98--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n98--2",
-  "images_at": "2026-12-25T12:18:19+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:19+00:00",
-  "updated_by": "CVidalG"
- },
  "v9-n980": {
   "crop_status": "rejected",
   "fields": {},
@@ -147366,15 +146592,6 @@
    }
   },
   "updated_at": "2026-12-25T11:44:24+00:00",
-  "updated_by": "CVidalG"
- },
- "v9-n99--2": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-n99--2",
-  "images_at": "2026-12-25T12:18:19+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:18:19+00:00",
   "updated_by": "CVidalG"
  },
  "v9-n990": {
@@ -147605,15 +146822,6 @@
   "images_at": "2026-12-25T12:13:43+00:00",
   "images_by": "CVidalG",
   "updated_at": "2026-12-25T12:13:43+00:00",
-  "updated_by": "CVidalG"
- },
- "v9-nԱՄԵՆԱՓՐԿԻՉ-ԽԱՉԵԼՈՒԹՅԱՆԽԱՉՔԱՐ": {
-  "crop_status": "rejected",
-  "fields": {},
-  "id": "v9-nԱՄԵՆԱՓՐԿԻՉ-ԽԱՉԵԼՈՒԹՅԱՆԽԱՉՔԱՐ",
-  "images_at": "2026-12-25T12:11:22+00:00",
-  "images_by": "CVidalG",
-  "updated_at": "2026-12-25T12:11:22+00:00",
   "updated_by": "CVidalG"
  }
 }
