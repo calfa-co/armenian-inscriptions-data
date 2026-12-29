@@ -62528,7 +62528,7 @@
   },
   "crop_status": "accepted",
   "fields": {
-   "transcription": "ԵՍ ԷՏԱՐՍ Կ⎣Ա⎦Ն⎣ԿՆԵ⎦Ց⎣Ի⎦  ՍԲ.\nԽԱՉՍ ՀԱՒՐ ԻՄ / ԴԻՒԱՏՈՒՐԻՆ,\nՔԱՍ⎣Պ⎦ԱՐԻՆ, ՄԱՐՔ⎣ԱՐՏԻՆ⎦։"
+   "transcription": "ԵՍ ԷՏԱՐՍ Կ⎣Ա⎦Ն⎣ԿՆԵ⎦Ց⎣Ի⎦ ՍԲ.\nԽԱՉՍ ՀԱՒՐ ԻՄ/ ԴԻՒԱՏՈՒՐԻՆ,\nՔԱՍ⎣Պ⎦ԱՐԻՆ, ՄԱՐՔ⎣ԱՐՏԻՆ⎦"
   },
   "id": "v4-n6",
   "images_at": "2026-12-25T22:38:34+00:00",
@@ -62554,8 +62554,8 @@
   },
   "review_status": "reviewed",
   "source_issue": 25,
-  "updated_at": "2026-09-25T16:59:08+00:00",
-  "updated_by": "EditaMatevosyan"
+  "updated_at": "2026-12-29T13:53:16+00:00",
+  "updated_by": "CVidalG"
  },
  "v4-n60": {
   "crop": {
