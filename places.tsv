@@ -1,0 +1,508 @@
+volume	lieu	en
+1	Պարիսպներ և բուրգեր	Ani, city walls and towers
+1	Պալատական եկեղեցի	Ani, Palace Church
+1	Հովհաննեսի եկեղեցի (ս. Հովհանէս)	Ani, Church of Hovhannes (St. Hovhannes)
+1	Առաքելոց եկեղեցի և գավիթ	Ani, Church of the Holy Apostles and gavit
+1	Բարսեղի հուշարձան	Ani, Monument of Barsegh
+1	Գրիգոր Պահլավունու եկեղեցի (ս. Գրիգոր)	Ani, Church of Grigor Pahlavuni (St. Gregory)
+1	Աբուխանմի եկեղեցի	Ani, Church of Abukhanm
+1	Մայր տաճար	Ani, Cathedral
+1	Գագիկի եկեղեցի	Ani, Church of Gagik
+1	Աբլղարիբ Պահլավունու եկեղեցի (ս. Փրկիչ)	Ani, Church of Ablgharib Pahlavuni (Holy Redeemer)
+1	Շուշան Պահլավունու եկեղեցի (ս. Հակոբ)	Ani, Church of Shushan Pahlavuni (St. Hakob)
+1	Ավագի հուշարձան	Ani, Monument of Avag
+1	Խամբուշենց եկեղեցի (ս. Աստվածածին)	Ani, Church of the Khambushents (Holy Mother of God)
+1	Մանուչեի մզկիթ	Ani, Mosque of Manuchihr
+1	Աբու-լ-մա-Ամրանի մզկիթ	Ani, Mosque of Abu-l-Maamran
+1	Սիթի Պահլավունու եկեղեցի (ս. Սարգիս)	Ani, Church of Siti Pahlavuni (St. Sargis)
+1	Գայլի հուշարձան	Ani, Monument of Gayl
+1	Սարկավագի եկեղեցի (ս. Սարգիս)	Ani, Church of Sarkavag (St. Sargis)
+1	Շախմատային եկեղեցի	Ani, Chessboard Church
+1	Զաքարեի եկեղեցի (Աստվածածնի վանք)	Ani, Church of Zakare (Monastery of the Holy Mother of God)
+1	Խաչուտի եկեղեցի (ս. Գրիգոր)	Ani, Church of Khachut (St. Gregory)
+1	Վրացական եկեղեցի	Ani, Georgian Church
+1	Տիգրան Հոնենցի եկեղեցի (Գր. Լուսավորիչ)	Ani, Church of Tigran Honents (St. Gregory the Illuminator)
+1	Սարգսի տուն	Ani, House of Sargis
+1	Վերաեսի հուշարձան	Ani, Monument of Veraes
+1	Քարիմադինի եկեղեցի	Ani, Church of Karimadin
+1	Հոռոմի եկեղեցի	Ani, Church of Horom
+1	Մխիթարի հուշարձան	Ani, Monument of Mkhitar
+1	Աղբերիկի եկեղեցի (ս. Աստվածածին)	Ani, Church of Aghberik (Holy Mother of God)
+1	Կիրակոսի տապանատուն	Ani, Mausoleum of Kirakos
+1	Վիմափոր եկեղեցի	Ani, Rock-cut Church
+1	Զաքարէ հեքիմի հիշատակագրությունը	Ani, memorial inscription of the physician Zakare
+1	Տիգրան Հոնենցի տապանատուն	Ani, Mausoleum of Tigran Honents
+1	Հովհաննեսի հուշարձան	Ani, Monument of Hovhannes
+1	Կազերի հուշարձան	Ani, Monument of Kazer
+1	Աղջկաբերդ (ս. Հովհանես)	Ani, Aghjkaberd (St. Hovhannes)
+1	Ծաղկոցաձորի այր	Ani, cave of Tsaghkotsadzor
+1	Արձանագրությունների բեկորներ, հավաքված քաղաքի զանազան վայրերից	Ani, fragments of inscriptions gathered from various parts of the city
+2	Տաթև գյուղ և Տաթևի վանք	Tatev village and Tatev Monastery
+2	Տանձատափ	Tandzatap
+2	Բարձրավան գյուղ և Բղենո գավառի Նորավանք	Bardzravan village and Bgheno-Noravank
+2	Հալիձոր և Հարանց անապատ	Halidzor and Harants Hermitage
+2	Շնհեր	Shnher
+2	Խոտ	Khot
+2	Խնձորեսկ	Khndzoresk
+2	Տեղ	Tegh
+2	Վերին շեն	Verin Shen
+2	Գորիս	Goris
+2	Յայջի	Yayji
+2	Սիսիան	Sisian
+2	Թանատաց վանք	Tanahat Monastery
+2	Աղուդի	Aghudi
+2	Վաղադնի վանք (Որոտնավանք)	Vaghadin Monastery (Vorotnavank)
+2	Լոր	Lor
+2	Դարաբաս (հնում Ըղուերծ)	Darabas (formerly Yghverts)
+2	Բնունիս	Bnunis
+2	Անգեղակոթ	Angeghakot
+2	Բռնակոթ	Brnakot
+2	Դաստակերտ	Dastakert
+2	Գետաթաղ	Getatagh
+2	Շնաթաղ	Shnatagh
+2	Բիչանագ	Bichanag
+2	Արծվանիկ (հնում՝ Երեց-Երեցվանիկ)	Artsvanik (formerly Yerets-Yeretsvanik)
+2	Վահանավանք	Vahanavank
+2	Հալիձոր (Դավիթ Բեկի բերդ)	Halidzor (Fortress of Davit Bek)
+2	Բեխ	Bekh
+2	Եղվարդ	Yeghvard
+2	Ուժանիս, հնում՝ Վժանիս կամ Վաժունիք	Uzhanis, formerly Vzhanis or Vazhunik
+3	Գնդեվանք և Գնդեվազ գյուղ	Gndevank and Gndevaz village
+3	Կեչուտ (ղուշչի)	Kechut (Ghushchi)
+3	Ջերմուկ	Jermuk
+3	Սոյլան (Հին գյուղատեղ)	Soylan (old village site)
+3	Մոզ ավանի ավերակներ	Ruins of the town of Moz
+3	Ագարակաձոր (Այար)	Agarakadzor (Ayar)
+3	Բոլորաբերդ (կուրթ կուլաղ)	Boloraberd (Kurt Kulagh)
+3	Էրթիչ գյուղատեղ	Ertich village site
+3	Արենի (Արփա)	Areni (Arpa)
+3	Աղավնաձոր (Այնազուր)	Aghavnadzor (Aynazur)
+3	Ռինդ	Rind
+3	Կարմրաշեն (Քյոթանլու)	Karmrashen (Kyotanlu)
+3	Գյոյարաս գյուղատեղ	Gyoyaras village site
+3	Հերհեր	Herher
+3	Արկազի ս. խաչ և Արկազ գյուղատեղ	Holy Cross of Arkaz and Arkaz village site
+3	Թանատի վանք (Ղարավանք)	Tanahat Monastery (Gharavank)
+3	Վերնաշեն (Բաշքենդ)	Vernashen (Bashkend)
+3	Սպիտակավոր Աստվածածնա վանք	Spitakavor Monastery of the Holy Mother of God
+3	Գլաձոր (Օրթաքենդ)	Gladzor (Ortakend)
+3	Միկոյան (Քեշիշքենդ)	Mikoyan (Keshishkend)
+3	Ալայազ գյուղ	Alayaz village
+3	Արատեսի վանք (Այսասի, Ղզըլգյուղ)	Arates Monastery (Aysasi, Ghzylgyugh)
+3	Ահերմոնի (Հերմոնի) վանք	Ahermon (Hermon) Monastery
+3	Ցաղաց քար վանք	Tsaghats Kar Monastery
+3	Շատին գյուղ և Շատիվանք	Shatin village and Shativank
+3	Հոստուն գյուղատեղ (պատմական Ոստինք)	Hostun village site (historical Ostink)
+3	Գյուլլիդուզ գյուղ	Gyulliduz village
+3	Ղոթուրավան գյուղ	Ghoturavan village
+3	Հորբադըղ գյուղ	Horbadygh village
+3	Թառաթումբ գյուղ	Taratumb village
+3	Հորս գյուղ	Hors village
+3	Քարագլուխ	Karaglukh
+3	Սելիմի կարավանատուն	Selim Caravanserai
+3	Մարտիրոս գյուղ	Martiros village
+3	Գյոմուր գյուղ	Gyomur village
+3	Ազիզբեկով (Փաշալու) գյուղ	Azizbekov (Pashalu) village
+3	Գյաբուտ գյուղատեղ	Gyabut village site
+3	Մարաթուզ գյուղատեղ	Maratuz village site
+3	Դամրչըլար գյուղատեղ	Damrchylar village site
+3	Ջուլ գյուղ	Jul village
+3	Թերփ գյուղ	Terp village
+3	Գյումուշխանէ գյուղատեղ	Gyumushkhane village site
+3	Աղխաչ գյուղ	Aghkhach village
+3	Ազադեկ գյուղ	Azadek village
+3	Կորադիս գյուղ (Կորոտյունք)	Koradis village (Korotyunk)
+3	Զեյթա գյուղ (Զեդեայ)	Zeyta village (Zedea)
+3	Փոռ գյուղ (Բոր)	Por village (Bor)
+3	Գանձակ (Ենգիջա)	Gandzak (Yengija)
+3	Գնիշիկ	Gnishik
+3	Խաչիկ գյուղ, շրջակայքը և Քարկոփի վանք	Khachik village, its surroundings and Karkop Monastery
+3	Նորավանք Ամաղուի	Noravank of Amaghu
+4	Նորադուզ (Նորատուս)	Noraduz (Noratus)
+4	Կամո քաղաք (Նոր Բայազետ-Գավառ)	Kamo town (Nor Bayazet-Gavar)
+4	Հայրավան	Hayravan
+4	Բատիկյան (Քյոսա Մահմադ—Գանձակ)	Batikyan (Kyosa Mahmad—Gandzak)
+4	Սարուխան (Դալիղարտաշ)	Sarukhan (Dalighartash)
+4	Հացառատ (Փաշաքենդ—Սռնեղի)	Hatsarat (Pashakend—Srneghi)
+4	Կարմիր (Ղուլալի)	Karmir (Ghulali)
+4	Լանջաղբյուր (Քյուզաջըղ)	Lanjaghbyur (Kyuzajygh)
+4	Արծվաքար (Ղշլաղ)	Artsvakar (Ghshlagh)
+4	Գյուղատեղեր Մանուչարի դաշտում	Village sites in the plain of Manuchar
+4	Գեղարքունիք (Բաշքենդ)	Gegharkunik (Bashkend)
+4	Աղկալա-Աղզիբիր (Լճափ)	Aghkala-Aghzibir (Lchap)
+4	Մուխան (Հաջի Մուխան)	Mukhan (Haji Mukhan)
+4	Բեղլու-Հյուսէին (Սարաչլու)	Beghlu-Hyusein (Sarachlu)
+4	Ներքին Ալուչալու (Վանավան—Կթանոց)	Nerkin Aluchalu (Vanavan—Ktanots)
+4	Լիճք (Գյոլ)	Lichk (Gyol)
+4	Վարդենիկ (Ներքին Գյոզալդարա—Վարդենիք)	Vardenik (Nerkin Gyozaldara—Vardenik)
+4	Աստղաձոր (Ալիղըռըխ—Կածիք-Կած)	Astghadzor (Alighyrykh—Katsik-Kats)
+4	Վաղաշեն (Ավդալաղալու)	Vaghashen (Avdalaghalu)
+4	Զոլաքար	Zolakar
+4	Թազագյուղ	Tazagyugh
+4	Վերին Գետաշեն (Վերին Ադիաման)	Verin Getashen (Verin Adiaman)
+4	Ադամխան	Adamkhan
+4	Մարտունի (Ներքին Ղարանլուխ—Ներքին Կզնուտ)	Martuni (Nerkin Gharanlukh—Nerkin Kznut)
+4	Վերին Ղարանլուխ (Վերին Կզնուտ)	Verin Gharanlukh (Verin Kznut)
+4	Երանոս (Ձագ)	Yeranos (Dzag)
+4	Ձորագյուղ (Վալի Աղալու—Շողագա—Շաղուագա)	Dzoragyugh (Vali Aghalu—Shoghaga—Shaghvaga)
+4	Վերին Քյոլաղռան (Փառականք)	Verin Kyolaghran (Parakank)
+4	Ներքին Գետաշեն (Ներքին Ադիաման—Կոթ)	Nerkin Getashen (Nerkin Adiaman—Kot)
+4	Մաքենյաց վանք	Makenyats Monastery
+4	Յարփուզլու	Yarpuzlu
+4	Գթաշեն—գյուղատեղ	Gtashen village site
+4	Կարճաղբյուր (Գյոդակ Բուլաղ)	Karchaghbyur (Gyodak Bulagh)
+4	Չախրլու	Chakhrlu
+4	Զառքենդ (Զարզիբիր)	Zarkend (Zarzibir)
+4	Շիշկայա	Shishkaya
+4	Վերին և Ներքին Շորժա գյուղեր	Verin and Nerkin Shorzha villages
+4	Դաշքենդ	Dashkend
+4	Զոդ (Սոդք—Սոթից ավան)	Zod (Sodk—town of Sotk)
+4	Մեծ Մազրա	Mets Mazra
+4	Փոքր Մազրա	Pokr Mazra
+4	Ակունք (Ղըրխբուլաղ—Ականք)	Akunk (Ghyrkhbulagh—Akank)
+4	Վարդենիս (Բասարգեչար—Վասակաշեն)	Vardenis (Basargechar—Vasakashen)
+4	Ազատ գյուղ (Աղքիլիսա)	Azat village (Aghkilisa)
+4	Ղամիշլու (Ղանլի)	Ghamishlu (Ghanli)
+4	Ծովակ (Ներքին Զաղալու)	Tsovak (Nerkin Zaghalu)
+4	Արդանիշ	Ardanish
+4	Ջիլ	Jil
+4	Շորժա	Shorzha
+5	Մեծիրանից ս. Հակոբա վանք	Monastery of St. Hakob of Metsirank
+5	Քոլատակ գյուղ	Kolatak village
+5	Կոշիկ անապատ	Koshik Hermitage
+5	Հավապտուկ կամ Հավուց-պտուկ վանք	Havaptuk or Havuts-Ptuk Monastery
+5	Գանձասարի վանք	Gandzasar Monastery
+5	Վանք գյուղ—(Գանձասար) և Դարբասներ	Vank village—(Gandzasar) and Darbasner
+5	Պառավաձոր գյուղատեղ	Paravadzor village site
+5	Վաճառ գյուղատեղ և շրջակայք	Vachar village site and surroundings
+5	Ծմակահող գյուղ	Tsmakahogh village
+5	Շահմասուր գյուղ	Shahmasur village
+5	Առաջաձոր	Arajadzor
+5	Կիչան գյուղ	Kichan village
+5	Ղազանչի գյուղ	Ghazanchi village
+5	Կոճղոտ գյուղ	Kochghot village
+5	Մեհմանա գյուղ	Mehmana village
+5	Կուսապատ գյուղ, հին Մոխրաթաղ գյուղատեղ և Ինն մաս անապատ	Kusapat village, old Mokhratagh village site and Inn Mas Hermitage
+5	Ջանյաթաղ գյուղ	Janyatagh village
+5	Գյուլաթաղ գյուղ	Gyulatagh village
+5	Մեծշեն գյուղ	Metsshen village
+5	Մաղավուզ գյուղ և Մայրաքաղաք կամ Քըղըքատեղ	Maghavuz village and Mayrakaghak or Kyghykategh
+5	Երից Մանկանց վանք	Yerits Mankants Monastery
+5	Դաստագիր—Դաստագյուլ—Դաստակերտ	Dastagir—Dastagyul—Dastakert
+5	Տոնաշեն գյուղ	Tonashen village
+5	Թալիշ գյուղի շրջակայք, Հոռեկա վանք, Դյութական գյուղատեղ	Surroundings of Talish village, Horek Monastery, Dyutakan village site
+5	Ջրվշտիկ կամ Եղիշե առաքյալի վանք	Jrvshtik or Monastery of the Apostle Yeghishe
+5	Վաղուհաս գյուղ և շրջակայք	Vaghuhas village and surroundings
+5	Բերդաձորի ս. Գրիգոր կամ Կարմիր վանք	St. Gregory of Berdadzor or Karmir Monastery
+5	Խադարի կամ Խադայի վանք	Khadar or Khada Monastery
+5	Հաթերք գյուղ և Ականա բերդ	Haterk village and Akana Fortress
+5	Չափար գյուղ	Chapar village
+5	Չարեքդարի վանք	Charekdar Monastery
+5	Սոֆուլու գյուղ—Տիգրանակերտ	Sofulu village—Tigranakert
+5	Ուլուբաբ—Պտկեսբերքի վանք	Ulubab—Ptkesberk Monastery
+5	Քարագլուխ գյուղ	Karaglukh village
+5	Բադարա (Պտրեցիք) գյուղ	Badara (Ptretsik) village
+5	Խնձրիստան գյուղ	Khndzristan village
+5	Խանձք գյուղ	Khandzk village
+5	Դահրավ գյուղ	Dahrav village
+5	Շուշի քաղաք	Shushi town
+5	Շոշ գյուղ	Shosh village
+5	Դռնավարզ գյուղ	Drnavarz village
+5	Ներքին Սղնեք	Nerkin Sghnek
+5	Ղարաբուլաղ գյուղ	Gharabulagh village
+5	Ավետարանոց կամ Չանախչի գյուղ	Avetaranots or Chanakhchi village
+5	Հացի գյուղ—Բռի եղցի	Hatsi village—Bri Yeghtsi
+5	Ղզղալա գյուղ	Ghzghala village
+5	Ննգի գյուղ	Nngi village
+5	Խաչմաս գյուղ	Khachmas village
+5	Ղավախան գյուղ	Ghavakhan village
+5	Գիշի գյուղ	Gishi village
+5	Ծովատեղ գյուղ	Tsovategh village
+5	Ճարտար գյուղ—Եղիշա կուսի անապատ	Chartar village—Hermitage of the Virgin Yeghisha
+5	Հերհեր գյուղ	Herher village
+5	Թաղավարդ գյուղ	Taghavard village
+5	Շեխեր գյուղ	Shekher village
+5	Ամարասի վանք	Amaras Monastery
+5	Ջրակույս գյուղ	Jrakuys village
+5	Դրախտիկ գյուղ	Drakhtik village
+5	Թաղլար գյուղ	Taghlar village
+5	Ծակուռի գյուղ	Tsakuri village
+5	Մամատաձոր գյուղ	Mamatadzor village
+5	Տումի գյուղ	Tumi village
+5	Տող գյուղ և շրջակայք	Togh village and surroundings
+5	Գտչա բերդ և Գտչա վանք	Gtich Fortress and Gtichavank
+5	Ցոր գյուղ	Tsor village
+5	Ծամձոր գյուղ	Tsamdzor village
+5	Սպիտակ խաչ վանք	Spitak Khach Monastery
+5	Հադրութ գյուղ	Hadrut village
+5	Թաղասեռ գյուղ	Taghaser village
+5	Կարզաբազար	Karzabazar
+5	Ծիծեռնավանք	Tsitsernavank
+5	Քոչիզ գյուղ	Kochiz village
+5	Մինքենդ գյուղ	Minkend village
+5	Շալվա գյուղ	Shalva village
+5	Ահմեդլու գյուղ	Ahmedlu village
+5	Միրիկ գյուղ	Mirik village
+5	Ֆարաջանց գյուղ	Farajants village
+5	Դադի վանք	Dadivank
+5	Ծար-Զառ գյուղ	Tsar-Zar village
+5	Չափնի կամ Զանկի գյուղ	Chapni or Zanki village
+5	Լևոնաբերդ-Լոհաբերդ	Levonaberd-Lohaberd
+5	Քիլիսալու գյուղ	Kilisalu village
+5	Մարջումակ գյուղ	Marjumak village
+5	Գանձակ քաղաք (Կիրովաբադ)	Gandzak city (Kirovabad)
+5	Սարով գյուղ	Sarov village
+5	Մռուտ գյուղ	Mrut village
+5	Աբլահ գյուղ	Ablah village
+5	Գետաշեն—Չայքենդ գյուղ	Getashen—Chaykend village
+5	Թոդան գյուղատեղ	Todan village site
+5	Կամո գյուղ (հնում՝ Բախշիկ)	Kamo village (formerly Bakhshik)
+5	Ազատ—Սուլուկ գյուղ	Azat—Suluk village
+5	Գյուլիստան գյուղ	Gyulistan village
+5	Եղակեր գյուղ	Yeghaker village
+5	Ներքին շեն	Nerkin Shen
+5	Էրքաջ գյուղ	Erkaj village
+5	Ոսկանապատ գյուղ	Voskanapat village
+5	Միրզիկ գյուղ և շրջակայք	Mirzik village and surroundings
+5	Խաչակապ—Ղուշչի գյուղ և շրջակայք	Khachakap—Ghushchi village and surroundings
+5	Մեծ Բանանց գյուղ և Թարգմանչաց անապատ	Mets Banants village and Targmanchats Hermitage
+5	Հարց հանգիստ—Չովդար գյուղ և Մլզնաբերդ (Մածնաբերդոյ) վանք	Harts Hangist—Chovdar village and Mlznaberd (Matsnaberd) Monastery
+5	Նյուգզար գյուղ	Nyugzar village
+5	Չարեքա անապատ	Charek Hermitage
+5	Գառնակեր գյուղ	Garnaker village
+5	Փիփի (Հին և Նոր)	Pipi (Old and New)
+5	Գարդմանիկ գյուղ	Gardmanik village
+5	Փառիսոս քաղաքատեղ (Շալաքենդ) և շրջակայք	Site of the city of Parisos (Shalakend) and surroundings
+5	Փոքր ու Մեծ Ղարամուրատ գյուղեր և Խամշի վանք	Pokr and Mets Gharamurat villages and Khamshi Monastery
+6	Դիլիջան, Ջուխտակ վանք	Dilijan, Jukhtak Monastery
+6	Դիլիջան, Մաթոսավանք	Dilijan, Matosavank
+6	Դիլիջան, Երկրագիտական թանգարան	Dilijan, Local History Museum
+6	Կույբիշև, Հաղարծնի վանք	Kuybyshev, Haghartsin Monastery
+6	Գոշ, Նոր Գետիկի վանք կամ Գոշավանք	Gosh, Monastery of Nor Getik or Goshavank
+6	Սև քար, Դեղձուտի վանք	Sevkar, Deghdznut Monastery
+6	Ծռվիզ, Մորո ձորո վանք	Tsrviz, Moro Dzor Monastery
+6	Աչաջուր, Մակարավանք	Achajur, Makaravank
+6	Գետաշեն, Առաքելոց վանք	Getashen, Arakelots Monastery
+6	Գետաշեն, Խնձորուտի եկեղեցին և խաչքարը	Getashen, church and khachkar of Khndzorut
+6	Գետաշեն, Սամսոնի վանք	Getashen, Samsonavank
+6	Սալահ	Salah
+6	Վերին Աղդան	Verin Aghdan
+6	Թալա	Tala
+6	Ենոքավան	Yenokavan
+6	Այգեհովիտ, Սրվեղի վանք	Aygehovit, Srvegh Monastery
+6	Գետաշեն, Զույգ եկեղեցիներ	Getashen, Twin Churches
+6	Գետաշեն, Թևավոր խաչ եկեղեցի	Getashen, Winged Cross Church
+6	Գետաշեն, Հին Կունեն	Getashen, Old Kunen
+6	Գետաշեն, Տամարքի գյուղատեղ	Getashen, Tamark village site
+7	Թեոդոսիա (Կաֆա), Երկրագիտական թանգարան	Feodosia (Kaffa), Local History Museum
+7	Թեոդոսիա (Կաֆա), Երկրագիտական թանգարանի պահեստ	Feodosia (Kaffa), storeroom of the Local History Museum
+7	Թեոդոսիա (Կաֆա), Ս. Սարգիս	Feodosia (Kaffa), St. Sargis
+7	Թեոդոսիա (Կաֆա), Ս. Սարգիս եկեղեցու /քարեդարանի/ բակ	Feodosia (Kaffa), courtyard of St. Sargis Church (lapidarium)
+7	Թեոդոսիա (Կաֆա), Հովհ. Այվազովսկու պատկերասրահ	Feodosia (Kaffa), Hovhannes Aivazovsky Picture Gallery
+7	Թեոդոսիա (Կաֆա), Խոջա Ծատուրի /Քեպանաքի/ աղբյուր	Feodosia (Kaffa), Fountain of Khoja Tsatur (Kepanak)
+7	Թեոդոսիա (Կաֆա), Հրեշտակապետաց եկեղեցի	Feodosia (Kaffa), Church of the Holy Archangels
+7	Թեոդոսիա (Կաֆա), Թեոդոսիայի հայկական մյուս հուշարձանները և նրանց վիմագրերը	Feodosia (Kaffa), other Armenian monuments of Feodosia and their inscriptions
+7	Ղրիմի ս. Խաչ վանքը	Holy Cross Monastery of Crimea
+7	Բելոգորսկ քաղաք (Ղարասու, Ղարասուբազար)	Bilohirsk town (Karasu, Karasubazar)
+7	Բոգատոյե (Բախչիելի)	Bahate (Bakhchieli)
+7	Զեմլյանիչնոյե (Օրթալանկ)	Zemlianychne (Ortalank)
+7	Տոպոլևկա (Թոփտի, Թոպլի)	Topolivka (Topti, Topli)
+7	Ստարի Կրիմ (Կիմերիում, Էսկի Կրիմ, Սուրխաթ)	Staryi Krym (Cimmerium, Eski Krym, Surkhat)
+7	Սիմֆերոպոլ (Ակմեչիտ)	Simferopol (Akmechit)
+7	Սիմֆերոպոլ (Ակմեչիտ), Սիմֆերոպոլի հայկական գերեզմանոց	Simferopol (Akmechit), Armenian cemetery
+7	Արմյանսկ (Օրբազար, Արմյանսկի բազար)	Armiansk (Orbazar, Armyansky Bazar)
+7	Արմյանսկ (Օրբազար, Արմյանսկի բազար), Արմյանսկի հայկական գերեզմանոց	Armiansk (Orbazar, Armyansky Bazar), Armenian cemetery
+7	Կրասնոպերեկոպսկ և Ջանկոյ	Krasnoperekopsk and Dzhankoi
+7	Սուդակ (Սուրոժ, Սոլդեյ, Սուգդեյ, Սուղտա)	Sudak (Surozh, Soldaia, Sugdeia, Sughta)
+7	Եվպատորիա (Եվպատորիա, Գեոզլև)	Yevpatoria (Yevpatoria, Geozlev)
+7	Գարադաղ (Սև լեռ)	Karadag (Black Mountain)
+7	Կերչ (Պանտիկապե)	Kerch (Panticapaeum)
+7	Ենիգալե (Կարկացա)	Yenikale (Karkatsa)
+7	Բախչիսարայ	Bakhchysarai
+7	Սևաստոպոլ-Խերսոնես	Sevastopol-Chersonesus
+7	Չորգուն գյուղ (Սևաստոպոլի մոտ)	Chorgun village (near Sevastopol)
+7	Յալթա	Yalta
+7	Ալուշտա	Alushta
+7	Կիև, Կիևի ս. Սոֆիա տաճարի արձանագրությունները	Kyiv, inscriptions of St. Sophia Cathedral
+7	Կիև, Ուկրաինայի պատմության թանգարան (Կիև)	Kyiv, Museum of the History of Ukraine
+7	Կիև, Կիև-Պեչորյան մայրավանք	Kyiv, Kyiv-Pechersk Lavra
+7	Լվով (Լեոպոլ, Լեոպոլիս, Լով, Իլով), Ս. Աստվածածին	Lviv (Leopol, Leopolis, Lov, Ilov), Holy Mother of God
+7	Լվով (Լեոպոլ, Լեոպոլիս, Լով, Իլով), Ս. Աստվածածին եկեղեցու հարավային բակ	Lviv (Leopol, Leopolis, Lov, Ilov), south courtyard of the Church of the Holy Mother of God
+7	Լվով (Լեոպոլ, Լեոպոլիս, Լով, Իլով), Ս. Աստվածածին եկեղեցու հյուսիսային բակ	Lviv (Leopol, Leopolis, Lov, Ilov), north courtyard of the Church of the Holy Mother of God
+7	Լվով (Լեոպոլ, Լեոպոլիս, Լով, Իլով), Ս. Աստվածածին եկեղեցու ներսի արձանագրությունները	Lviv (Leopol, Leopolis, Lov, Ilov), inscriptions inside the Church of the Holy Mother of God
+7	Լվով (Լեոպոլ, Լեոպոլիս, Լով, Իլով), Լվովի գիտական թանգարան	Lviv (Leopol, Leopolis, Lov, Ilov), Lviv Scientific Museum
+7	Լվով (Լեոպոլ, Լեոպոլիս, Լով, Իլով), Լվովի պատմության թանգարանի պատկերասրահ	Lviv (Leopol, Leopolis, Lov, Ilov), picture gallery of the Lviv History Museum
+7	Լվով (Լեոպոլ, Լեոպոլիս, Լով, Իլով), Լիչակովյան գերեզմանոց	Lviv (Leopol, Leopolis, Lov, Ilov), Lychakiv Cemetery
+7	Վերխնայա Բալկա գյուղ (Լվովի մարզ, Պուստոմիտովսկու շրջան)	Verkhnia Bilka village (Lviv region, Pustomyty district)
+7	Արձանագրություններ կնքադրոշմների վրա	Inscriptions on seal impressions
+7	Եղբայրությունների կնիքներ	Seals of confraternities
+7	Տոհմանշաններ	Family emblems
+7	Տեռնոպոլի մարզ, Յազլովեց, Հաճկատար ս. Աստվածածին	Ternopil region, Yazlovets, Holy Mother of God Hachkatar
+7	Հին Գալիչ	Old Halych
+7	Տրուսկավեց	Truskavets
+7	Չեռնովցի	Chernivtsi
+7	Չեռնովցի, Չեռնովցիի քաղաքային գերեզմանատուն	Chernivtsi, city cemetery
+7	Իվանո-Ֆրանկովսկ	Ivano-Frankivsk
+7	Կուտի	Kuty
+7	Կուտի, Կուտի հայկական գերեզմանոց	Kuty, Armenian cemetery
+7	Սնյատին	Sniatyn
+7	Տիսմենիցա	Tysmenytsia
+7	Կամենեց-Պոդոլսկ	Kamianets-Podilskyi
+7	Կամենեց-Պոդոլսկ, Կամենեց-Պոդոլսկի երկրագիտական թանգարան	Kamianets-Podilskyi, Local History Museum
+7	Ժվանեց	Zhvanets
+7	Մոգիլև-Պոդոլսկ	Mohyliv-Podilskyi
+7	Օդեսայի մարզ, Օդեսա քաղաք	Odesa region, Odesa city
+7	Օդեսայի մարզ, Օդեսա քաղաք, Օդեսայի հայկական գերեզմանոց	Odesa region, Odesa city, Armenian cemetery
+7	Իզմայիլ (Իսմայիլ)	Izmail (Ismail)
+7	Կիլիա (Քիլի)	Kiliia (Kili)
+7	Բելգորոդ-Դնեստրովսկ, Ս. Օգսենտ եկեղեցի	Bilhorod-Dnistrovskyi, Church of St. Auxentius
+7	Բելգորոդ-Դնեստրովսկ, Բելգորոդ-Դնեստրովսկի հայկական գերեզմանոց	Bilhorod-Dnistrovskyi, Armenian cemetery
+7	Քիշնև, Քիշնևի հին հայկական /ս. Աստվածածին/ եկեղեցի	Chisinau, old Armenian church (Holy Mother of God)
+7	Քիշնև, Քիշնևի նոր հայկական /ս. Հարություն/ եկեղեցի և գերեզմանոց	Chisinau, new Armenian church (Holy Resurrection) and cemetery
+7	Կոտովսկ	Kotovsk
+7	Օրգեև, Օրգեևի հայկական գերեզմանոց	Orhei, Armenian cemetery
+7	Բելցի (Բելց, Բելըց)	Balti (Belts, Belyts)
+7	Գրիգորիոպոլ, Իզմայիլյան գերեզմանոց	Grigoriopol, Izmayilyan cemetery
+7	Գրիգորիոպոլ, Ղավշանյան գերեզմանոց	Grigoriopol, Ghavshanyan cemetery
+8	Մոսկվա, Մոսկվայի Ս. Հարություն եկեղեցի	Moscow, Church of the Holy Resurrection
+8	Մոսկվա, Մոսկվայի հայկական գերեզմանոց	Moscow, Armenian cemetery
+8	Մոսկվա, Մոսկվայի հայկական գերեզմանոց, Խալաթյանների տոհմական դամբարանատուն	Moscow, Armenian cemetery, Khalatyan family mausoleum
+8	Մոսկվա, Մոսկվայի հայկական գերեզմանոց, Նազարյանների տոհմական դամբարանատուն	Moscow, Armenian cemetery, Nazaryan family mausoleum
+8	Մոսկվա, Մոսկվայի Նովոդևիչե մենաստան և գերեզմանոց	Moscow, Novodevichy Convent and Cemetery
+8	Մոսկվա, Լազարյան ճեմարան	Moscow, Lazarev Institute
+8	Մոսկվա, Մոսկվայի Կրեմլի Զինապալատի հայերեն արձանագրությունները	Moscow, Armenian inscriptions of the Kremlin Armoury
+8	Մոսկվա, Մոսկվայի Պատմության պետական թանգարան	Moscow, State Historical Museum
+8	Սանկտ-Պետերբուրգ (Պետրոգրադ, Լենինգրադ), Սմոլենսկյան հայկական գերեզմանոց	St. Petersburg (Petrograd, Leningrad), Smolensky Armenian Cemetery
+8	Սանկտ-Պետերբուրգ (Պետրոգրադ, Լենինգրադ), Սանկտ-Պետերբուրգի Ալ. Նևսկու մայրավանք (լավրա)	St. Petersburg (Petrograd, Leningrad), Alexander Nevsky Lavra
+8	Սանկտ-Պետերբուրգ (Պետրոգրադ, Լենինգրադ), Պետական Էրմիտաժ	St. Petersburg (Petrograd, Leningrad), State Hermitage
+8	Սանկտ-Պետերբուրգ (Պետրոգրադ, Լենինգրադ), ԽՍՀՄ ժողովուրդների ազգագրության թանգարան	St. Petersburg (Petrograd, Leningrad), Museum of Ethnography of the Peoples of the USSR
+8	Թաթարական Հանրապետություն, Մեծ Բուլղար	Tatar Republic, Great Bolgar
+8	Տետյուշի գյուղ	Tetyushi village
+8	Կազան (Ղազան)	Kazan (Ghazan)
+8	Աստրախան (Իթիլ, Հաջի Թարխան, Հաշդարխան)	Astrakhan (Itil, Haji Tarkhan, Hashdarkhan)
+8	Ռոստովի մարզ, Ռոստովի Ս. Խաչ վանքի և նրա շրջակայքի արձանագրությունները	Rostov region, inscriptions of Holy Cross Monastery and its surroundings
+8	Ռոստովի մարզ, Ս. Խաչ վանքի բակ	Rostov region, courtyard of Holy Cross Monastery
+8	Ռոստովի մարզ, Ս. Խաչ վանքի հյուսիսային գերեզմանոց	Rostov region, north cemetery of Holy Cross Monastery
+8	Նոր Նախիջևան, Գրիգոր Լուսավորիչ եկեղեցի	Nor Nakhichevan, Church of St. Gregory the Illuminator
+8	Նոր Նախիջևան, Գրիգոր Լուսավորիչ եկեղեցու գավիթ	Nor Nakhichevan, gavit of the Church of St. Gregory the Illuminator
+8	Նոր Նախիջևան, Ս. Նիկողայոս եկեղեցի	Nor Nakhichevan, Church of St. Nikoghayos
+8	Նոր Նախիջևան, Ս. Թեոդորոս եկեղեցին և նրա արձանագրությունները	Nor Nakhichevan, Church of St. Teodoros and its inscriptions
+8	Նոր Նախիջևան, Խնդրակատար Ս. Աստվածածին	Nor Nakhichevan, Holy Mother of God Khndrakatar
+8	Նոր Նախիջևան, Ս. Համբարձում	Nor Nakhichevan, Holy Ascension
+8	Նոր Նախիջևան, Ս. Գևորգ	Nor Nakhichevan, St. Gevorg
+8	Նոր Նախիջևան, Ս. Կարապետ	Nor Nakhichevan, St. Karapet
+8	Մյասնիկյանի շրջան, Չալթր (Չալդր, Չլդր) գյուղ	Myasnikyan district, Chaltyr (Chaldr, Chldr) village
+8	Նիսվիթա (Նիսութա, Նեսվետա) գյուղ	Nisvita (Nisuta, Nesveta) village
+8	Մեծ Սալա	Mets Sala
+8	Փոքր Սալա (Սուլթան Սալա)	Pokr Sala (Sultan Sala)
+8	Թանգարանային ցուցանմուշներ, բերված Նոր Նախիջևանից	Museum objects brought from Nor Nakhichevan
+8	Տագանրոգ	Taganrog
+8	Մայկոպ	Maykop
+8	Կրասնոդարի երկրամաս, Կրասնոդար քաղաք	Krasnodar territory, Krasnodar city
+8	Արմավիր, Ս. Աստվածածին եկեղեցու բակ	Armavir, courtyard of the Church of the Holy Mother of God
+8	Արմավիր, Ս. Աստվածածին եկեղեցու ներսի արձանագրությունները	Armavir, inscriptions inside the Church of the Holy Mother of God
+8	Արմավիր, Արմավիրի երկրագիտական թանգարան	Armavir, Local History Museum
+8	Պյատիգորսկ	Pyatigorsk
+8	Նոր Եդեսիա (նախկին՝ Ղորա, Ղորայի), Նոր Եդեսիայի հայկական գերեզմանոց	Nor Yedesia (formerly Ghora, Ghorayi), Armenian cemetery
+8	Բուդյոնովսկ (Պրիկումսկ, նախկինում՝ Մաճառ, Ս. Խաչ)	Budyonnovsk (Prikumsk, formerly Majar, Surb Khach)
+8	Բուդյոնովսկ (Պրիկումսկ, նախկինում՝ Մաճառ, Ս. Խաչ), Բուդյոնովսկի հայկական գերեզմանոց	Budyonnovsk (Prikumsk, formerly Majar, Surb Khach), Armenian cemetery
+8	Ղզլար, Ղզլարի հայկական գերեզմանոց	Kizlyar, Armenian cemetery
+8	Չեչնիա, Շելկովսկայա (Շելկոզավոդսկայա) ստանիցա	Chechnya, Shelkovskaya (Shelkozavodskaya) stanitsa
+8	Դաղստանի Հանրապետություն, Դերբենտ քաղաք, Դերբենտի հայկական գերեզմանոց	Republic of Dagestan, Derbent city, Armenian cemetery
+8	Դաղստանի Հանրապետություն, Դերբենտ քաղաք, Դերբենտի հայկական գերեզմանոց, Օրբելյանների տապանաշար	Republic of Dagestan, Derbent city, Armenian cemetery, row of Orbelyan family tombs
+8	Դաղստանի Հանրապետություն, Դերբենտ քաղաք	Republic of Dagestan, Derbent city
+8	Մոլլա-Խալիլ գյուղ (Դերբենտի շրջան)	Molla-Khalil village (Derbent district)
+9	Ալավերդի	Alaverdi
+9	Սանահին, Սանահնի վանք	Sanahin, Sanahin Monastery
+9	Սանահին	Sanahin
+9	Ակներ	Akner
+9	Հաղբատ, Հաղբատի վանք	Haghpat, Haghpat Monastery
+9	Հաղբատ, Անապատ եկեղեցի	Haghpat, Hermitage Church
+9	Հաղբատ, Հաղբատ գյուղում և շրջակայքում	Haghpat, Haghpat village and surroundings
+9	Հաղբատ, Կայան բերդ	Haghpat, Kayan Fortress
+9	Հաղբատ, Աթոռիկ գյուղատեղ	Haghpat, Atorik village site
+9	Հաղբատ	Haghpat
+9	Ծաղկաշատ	Tsaghkashat
+9	Նեղուց	Neghuts
+9	Շնող	Shnogh
+9	Ճոճկան, Նահատակի վանք	Chochkan, Nahatak Monastery
+9	Ախթալա, Ախթալայի վանք	Akhtala, Akhtala Monastery
+9	Շամլուղ	Shamlugh
+9	Ջիլիզա, Խորակերտի վանք	Jiliza, Khorakert Monastery
+9	Ջիլիզա, «Վերին Վելադ» վանք	Jiliza, “Verin Velad” Monastery
+9	Աքորի	Akori
+9	Հագվի	Hagvi
+9	Օձուն	Odzun
+9	Օձուն, Հոռոմայրի վանք	Odzun, Horomayr Monastery
+9	Արդվի	Ardvi
+9	Արդվի, Սրբանեսի վանք	Ardvi, Srbanes Monastery
+9	Մղարթ	Mghart
+9	Ծաթեր	Tsater
+9	Արևածագ	Arevatsag
+9	Կարմիր Աղեկ	Karmir Aghek
+9	Այգեհատ	Aygehat
+9	Այգեհատ, Իգահատ գյուղատեղ	Aygehat, Igahat village site
+9	Քոբեր	Kober
+9	Դսեղ, Բարձրաքաշի վանք	Dsegh, Bardzrakash Monastery
+9	Դսեղ	Dsegh
+9	Դսեղ, Քառասնից Մանկանց վանք	Dsegh, Karasnits Mankants Monastery
+9	Քարինջ	Karinj
+9	Մարց	Marts
+9	Չկալով	Chkalov
+9	Շամուտ	Shamut
+9	Աթան	Atan
+9	Սպիտակի ենթաշրջան	Spitak sub-district
+9	Արջուտ	Arjut
+9	Գոգարան	Gogaran
+9	Վանաձոր	Vanadzor
+9	Դեբեդ	Debed
+9	Ֆիոլետովո	Fioletovo
+9	Ստեփանավան	Stepanavan
+9	Գյուլագարակ	Gyulagarak
+9	Գարգառ	Gargar
+9	Վարդաբլուր	Vardablur
+9	Կուրթան	Kurtan
+9	Կողես	Koghes
+9	Յաղդան	Yaghdan
+9	Ագարակ	Agarak
+9	Լեջան	Lejan
+9	Ուռուտ	Urut
+9	Սվերդլով	Sverdlov
+9	Լոռի բերդ	Lori Berd
+9	Նոյեմբերյան	Noyemberyan
+9	Մշկավանք (Մշակավանք)	Mshkavank (Mshakavank)
+9	Կողբ, Տվարագեղցի	Koghb, Tvarageghtsi
+9	Կողբ, Ջուխտագեղցի	Koghb, Jukhtageghtsi
+9	Կողբ	Koghb
+9	Դովեղ	Dovegh
+9	Կոթի, Ս. Սարգիս վանք	Koti, St. Sargis Monastery
+9	Բերդավան	Berdavan
+9	Խուճապի վանք	Khuchap Monastery
+9	Մեծավան	Metsavan
+9	Սամցևրիս	Samtsevrisi
+10	Գյումրի	Gyumri
+10	Երերույքի տաճար	Yererouk Basilica
+10	Լանջիկ	Lanjik
+10	Ձիթհանքով	Dzithankov
+10	Հայկաձոր - Կարմիր վանք	Haykadzor - Karmir Monastery
+10	Սառնաղբյուր	Sarnaghbyur
+10	Սարակապ	Sarakap
+10	Բարձրաշեն	Bardzrashen
+10	Լեռնակերտ	Lernakert
+10	Պեմզաշեն	Pemzashen
+10	Հառիճավանք	Harichavank
+10	Արթիկ	Artik
+10	Լմբատավանք	Lmbatavank
+10	Սարալանջ	Saralanj
+10	Նոր Կյանք	Nor Kyank
+10	Հոռոմ	Horom
+10	Ջրառատ	Jrarat
+10	Մարմաշեն	Marmashen
+10	Մարմաշեն–Խաչի ձոր	Marmashen–Khachi Dzor
+10	Արձանագրություններ Խաչի ձորի նորաբաց եկեղեցու տարածքից	Inscriptions from the site of the newly discovered church of Khachi Dzor
+10	Մայիսյան	Mayisyan
+10	Քեթի	Keti
+10	Բանդիվան	Bandivan
+10	Մուսայելյան (Աշոցք)	Musayelyan (Ashotsk)
+10	Հարթաշեն	Hartashen
+10	Զույգաղբյուր գյուղատեղ	Zuygaghbyur village site
