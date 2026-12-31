@@ -23666,7 +23666,7 @@
   },
   "crop_status": "accepted",
   "fields": {
-   "transcription": "ՄԱՏԱՆԻ/ ԷՐ ԱՆԱԿՆ Ե/ԴԻՐ ՍՈՓԻ Ս/ԻՆԵԱՑ ՏԻԿԻ/Ն..."
+   "transcription": "ՄԱՏԱՆԻ/ ԷՐ ԱՆԱԿՆ Ե/ԴԻՐ ՍՈՓԻ Ս/ԻՆԵԱՑ ՏԻԿԻ⎡Ն..."
   },
   "id": "v3-n2",
   "images_at": "2026-12-25T22:26:22+00:00",
@@ -23692,7 +23692,7 @@
   },
   "review_status": "reviewed",
   "source_issue": 13,
-  "updated_at": "2026-12-31T14:49:44+00:00",
+  "updated_at": "2026-12-31T14:56:15+00:00",
   "updated_by": "CVidalG"
  },
  "v3-n20": {
@@ -29116,7 +29116,7 @@
   },
   "crop_status": "corrected",
   "fields": {
-   "transcription": "... ԻՇԽԱՆԻ Ս⎡ԻՒՆԵԱՑ⎤ ..."
+   "transcription": "... ԻՇ⎤ԽԱՆԻ Ս⎡ԻՒՆԵԱՑ⎤ ..."
   },
   "id": "v3-n4",
   "images_at": "2026-12-25T22:26:22+00:00",
@@ -29142,8 +29142,8 @@
   },
   "review_status": "reviewed",
   "source_issue": 14,
-  "updated_at": "2026-09-25T16:27:19+00:00",
-  "updated_by": "EditaMatevosyan"
+  "updated_at": "2026-12-31T14:56:15+00:00",
+  "updated_by": "CVidalG"
  },
  "v3-n40": {
   "crop_status": "rejected",
