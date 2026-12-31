@@ -79,7 +79,7 @@ volume	lieu	en	district	district_en	latitude	longitude	position	wikipedia	encycl
 3	Աղավնաձոր (Այնազուր)	Aghavnadzor (Aynazur)	Արփա գետի հովիտ	Arpa river valley	39.78361	45.22806	exact	https://hy.wikipedia.org/wiki/Աղավնաձոր_(Վայոց_ձորի_մարզ)	vol. 1, p. 247	https://hy.wikisource.org/wiki/ՀՍՀ/ԱՂԱՎՆԱՁՈՐ_(ԵՂԵԳՆԱՁՈՐԻ_ՇՐՋԱՆ)
 3	Ռինդ	Rind	Արփա գետի հովիտ	Arpa river valley	39.75972	45.18	exact	https://hy.wikipedia.org/wiki/Ռինդ	vol. 9, p. 666	https://hy.wikisource.org/wiki/Էջ:Հայկական_Սովետական_Հանրագիտարան_(Soviet_Armenian_Encyclopedia)_9.djvu/666
 3	Կարմրաշեն (Քյոթանլու)	Karmrashen (Kyotanlu)	Հերհերի ձոր	Herher valley	39.81639	45.53056	exact	https://hy.wikipedia.org/wiki/Կարմրաշեն_(Վայոց_ձորի_մարզ)	vol. 5, p. 337	https://hy.wikisource.org/wiki/ՀՍՀ/ԿԱՐՄՐԱՇԵՆ_ՀՍՍՀ_ԱԶԻԶԲԵԿՈՎԻ_ՇՐՋԱՆ
-3	Գյոյարաս գյուղատեղ	Gyoyaras village site	Հերհերի ձոր	Herher valley	39.7957	45.5386	approximate			
+3	Գյոյաբաս գյուղատեղ	Gyoyabas village site	Հերհերի ձոր	Herher valley	39.7957	45.5386	approximate			
 3	Հերհեր	Herher	Հերհերի ձոր	Herher valley	39.77333	45.53861	exact	https://hy.wikipedia.org/wiki/Հերհեր_(Վայոց_ձորի_մարզ)	vol. 6, p. 379	https://hy.wikisource.org/wiki/ՀՍՀ/ՀԵՐՀԵՐ_ԱԶԻԶԲԵԿՈՎԻ_ՇՐՋԱՆ
 3	Արկազի ս. խաչ և Արկազ գյուղատեղ	Holy Cross of Arkaz and Arkaz village site	Սրկղունյաց ձոր	Srkghunyats valley	39.79262	45.36352	exact	https://hy.wikipedia.org/wiki/Սուրբ_Խաչ_վանք_(Արկազ)		
 3	Թանատի վանք (Ղարավանք)	Tanahat Monastery (Gharavank)	Սրկղունյաց ձոր	Srkghunyats valley	39.7897	45.4006	exact	https://hy.wikipedia.org/wiki/Թանահատի_վանք_(Վերնաշեն)	vol. 4, p. 137	https://hy.wikisource.org/wiki/ՀՍՀ/ԹԱՆԱԴԵ_ՎԱՆՔ
@@ -153,6 +153,7 @@ volume	lieu	en	district	district_en	latitude	longitude	position	wikipedia	encycl
 4	Կարճաղբյուր (Գյոդակ Բուլաղ)	Karchaghbyur (Gyodak Bulagh)	Վարդենիսի շրջան	Vardenis district	40.16389	45.57222	exact	https://hy.wikipedia.org/wiki/Կարճաղբյուր	vol. 5, p. 328	https://hy.wikisource.org/wiki/ՀՍՀ/ԿԱՐՃԱՂԲՅՈՒՐ
 4	Չախրլու	Chakhrlu	Վարդենիսի շրջան	Vardenis district	40.17222	45.68861	exact	https://hy.wikipedia.org/wiki/Խաչաղբյուր_(Գեղարքունիքի_մարզ)	vol. 11, p. 7	https://hy.wikisource.org/wiki/Էջ:Հայկական_Սովետական_Հանրագիտարան_(Soviet_Armenian_Encyclopedia)_11.djvu/7
 4	Զառքենդ (Զարզիբիր)	Zarkend (Zarzibir)	Վարդենիսի շրջան	Vardenis district	40.18	45.9	exact	https://hy.wikipedia.org/wiki/Կութ	vol. 3	https://hy.wikisource.org/wiki/ՀՍՀ/ԶԱՌՔԵՆԴ
+4	Ազիզլու (Մեծ Ղարաղոյուն)	Azizlu (Mets Gharaghoyun)	Վարդենիսի շրջան	Vardenis district	40.15	45.86667	exact	https://hy.wikipedia.org/wiki/Նորաբակ	vol. 1, p. 119	https://hy.wikisource.org/wiki/ՀՍՀ/ԱԶԻԶԼՈՒ
 4	Շիշկայա	Shishkaya	Վարդենիսի շրջան	Vardenis district	40.31167	45.68	exact	https://hy.wikipedia.org/wiki/Գեղամասար	vol. 8, p. 509	https://hy.wikisource.org/wiki/Էջ:Հայկական_Սովետական_Հանրագիտարան_(Soviet_Armenian_Encyclopedia)_8.djvu/509
 4	Վերին և Ներքին Շորժա գյուղեր	Verin and Nerkin Shorzha villages	Վարդենիսի շրջան	Vardenis district	40.0967	45.8003	exact	https://hy.wikipedia.org/wiki/Վերին_Շորժա https://hy.wikipedia.org/wiki/Ներքին_Շորժա	vol. 8, p. 266	https://hy.wikisource.org/wiki/Էջ:Հայկական_Սովետական_Հանրագիտարան_(Soviet_Armenian_Encyclopedia)_8.djvu/266
 4	Դաշքենդ	Dashkend	Վարդենիսի շրջան	Vardenis district	40.12639	45.79111	exact	https://hy.wikipedia.org/wiki/Այրք	vol. 3, p. 290	https://hy.wikisource.org/wiki/ՀՍՀ/ԴԱՇՔԵՆԴ
