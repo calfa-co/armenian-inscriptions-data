@@ -20980,7 +20980,7 @@
   },
   "crop_status": "corrected",
   "fields": {
-   "transcription": "ԵՍ ՍՈՓԻ ՍԻՒՆԵԱՑ ՏԻ/ԿԻՆ, ԴԵՐԱՆԿԻՆ [Կ]\nԴՈՒՍ/ՏՐ, ԿԻՆ ՍՄԲԱՏԱ, ՈՐԴԻ/ ԱՇՈՏԻ ՍԻՒՆԵԱՑ\nԻՇԽԱՆ/Ի, ՇԻՆԵՑԻ ԶԵԿԵՂԵՑԻՍ..."
+   "transcription": "ԵՍ ՍՈՓԻ ՍԻՆԵԱՑ ՏԻ/ԿԻՆ, ԴԵՐԱՆԿԻՆ [Կ]\nԴՈՒՍ/ՏՐ, ԿԻՆ ՍՄՊԱՏԱ, ՈՐԴԻ/ ԱՇՈՏԻ ՍԻՆԵՑ\nԻՇԽԱՆ/Ի, ՇԻՆԵՑԻ ԶԵԿԵՂԵՑԻՍ..."
   },
   "id": "v3-n1",
   "images_at": "2026-12-25T22:26:22+00:00",
@@ -21006,8 +21006,8 @@
   },
   "review_status": "reviewed",
   "source_issue": 1,
-  "updated_at": "2026-09-25T11:59:39+00:00",
-  "updated_by": "EditaMatevosyan"
+  "updated_at": "2026-12-31T14:49:44+00:00",
+  "updated_by": "CVidalG"
  },
  "v3-n10": {
   "crop": {
@@ -23666,7 +23666,7 @@
   },
   "crop_status": "accepted",
   "fields": {
-   "transcription": "ՄԱՏԱՆԻ/ ԷՐ ԱՆԱԿՆ Ե/ԴԻՐ ՍՈՓԻ Ս/ՒՆԵԱՑ ՏԻԿԻ/Ն..."
+   "transcription": "ՄԱՏԱՆԻ/ ԷՐ ԱՆԱԿՆ Ե/ԴԻՐ ՍՈՓԻ Ս/ԻՆԵԱՑ ՏԻԿԻ/Ն..."
   },
   "id": "v3-n2",
   "images_at": "2026-12-25T22:26:22+00:00",
@@ -23692,8 +23692,8 @@
   },
   "review_status": "reviewed",
   "source_issue": 13,
-  "updated_at": "2026-09-25T16:25:40+00:00",
-  "updated_by": "EditaMatevosyan"
+  "updated_at": "2026-12-31T14:49:44+00:00",
+  "updated_by": "CVidalG"
  },
  "v3-n20": {
   "crop": {
